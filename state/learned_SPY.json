@@ -1,0 +1,51 @@
+{
+  "generated": "2026-12-06T21:42:45.644385+00:00",
+  "symbol": "SPY",
+  "bars": {
+    "from": "2026-09-14 09:30",
+    "to": "2026-12-04 16:00"
+  },
+  "split": "2026-11-02 10:15",
+  "base": {
+    "train": {
+      "trades": 125,
+      "wins": 41,
+      "winrate": 32.8,
+      "avg_r": -0.09,
+      "net": -142.55,
+      "pf": 0.43
+    },
+    "test": {
+      "trades": 106,
+      "wins": 33,
+      "winrate": 31.1,
+      "avg_r": -0.08,
+      "net": -118.99,
+      "pf": 0.4
+    }
+  },
+  "learned": {
+    "train": {
+      "trades": 61,
+      "wins": 22,
+      "winrate": 36.1,
+      "avg_r": 0.07,
+      "net": -53.78,
+      "pf": 0.54
+    },
+    "test": {
+      "trades": 48,
+      "wins": 16,
+      "winrate": 33.3,
+      "avg_r": -0.01,
+      "net": -48.1,
+      "pf": 0.44
+    }
+  },
+  "rules": [
+    {
+      "type": "block_side",
+      "side": "short"
+    }
+  ]
+}
